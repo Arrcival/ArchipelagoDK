@@ -3,7 +3,7 @@ from .Options import (
     AssignmentCompletionGoal, Dome, ExtraIronFiller, ExtraWaterFiller, Keeper, DomeGadget, MapSize, Difficulty, RelicExplosionDeathLink,
     DrillUpgradesAmount, ProgressionType, KineticSpheresUpgradesAmount, SphereLifetimeUpgradesAmount, BeastmasterMiningUpgradesAmount, DroneyardDronesAmount, 
     ExtraCobaltFiller, MiningEverythingVictory, MustBeChallengeMode, StartingWaterItems, StartingCobaltItems, 
-    StartingAssignment, TrapWaveShortener, KunaiUpgradesAmount, CatgoblinsAmount, HaveDLC,
+    StartingAssignment, TrapWaveShortener, KunaiUpgradesAmount, CatgoblinsAmount, HaveDLC, ClearingAssignmentSendsTreasures,
     DefaultMiningStrength, DefaultMovementSpeed, MiningStrengthBonusValue, MiningStrengthBonusAmount, MovementSpeedBonusValue, MovementSpeedBonusAmount
     )
 
@@ -39,6 +39,7 @@ dk_option_groups: list[OptionGroup] = [
     ]),
     OptionGroup("Guild assignments", [
         MustBeChallengeMode,
+        ClearingAssignmentSendsTreasures,
         StartingWaterItems,
         StartingCobaltItems,
         StartingAssignment,

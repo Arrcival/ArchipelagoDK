@@ -235,6 +235,11 @@ class MustBeChallengeMode(Toggle):
     internal_name = "challenge_mode"
     display_name = "Challenge mode"
 
+class ClearingAssignmentSendsTreasures(Toggle):
+    """Clearing the assignment checks the associated treasures"""
+    internal_name = "clear_sends_treasure"
+    display_name = "Clearing sends treasures"
+
 class AssignmentCompletionGoal(Range):
     """How many guild assignments you have to clear to clear the world."""
     internal_name = "assignment_amount"
@@ -325,3 +330,4 @@ class DomeKeeperOptions(PerGameCommonOptions):
     first_assignment: StartingAssignment
     assignment_amount: AssignmentCompletionGoal
     start_inventory_from_pool: StartInventoryPool
+    clear_sends_treasure: ClearingAssignmentSendsTreasures

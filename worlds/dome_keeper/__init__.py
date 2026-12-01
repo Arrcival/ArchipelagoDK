@@ -233,7 +233,8 @@ class DomeKeeperWorld(World):
             "defaultMovement": self.options.default_movement_speed.value,
             "movementBonus": self.options.movement_speed_value.value,
             "challengeMode": self.options.challenge_mode.value,
-            "relicDeath": self.options.relic_death.value
+            "relicDeath": self.options.relic_death.value,
+            "clearingSendsCheck": self.options.clear_sends_treasure.value,
         }
 
     def get_filler_item_name(self) -> str:
